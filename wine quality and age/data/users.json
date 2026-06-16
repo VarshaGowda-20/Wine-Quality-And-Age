@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "username": "admin",
+    "password_hash": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+    "role": "admin"
+  },
+  {
+    "id": "a785e7f9-155b-41af-8fa7-7f9cd0523923",
+    "username": "Varsha",
+    "password_hash": "862c51dd41e67490ccc3de73fbb01112e560e6dc7d2f61746f6d8f50709031cb",
+    "role": "user"
+  }
+]
